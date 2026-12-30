@@ -1521,63 +1521,23 @@
               <div class="section-eyebrow">SIGN UP · 線上報名</div>
               <h3 class="form-title">填表參加跨年火鍋趴</h3>
             </div>
-            <span class="demo-pill">前端展示版</span>
           </div>
 
-          <form class="signup-form" id="signupForm" novalidate>
-            <div class="form-row-2">
-              <div class="field" id="fieldName">
-                <label for="regName">姓名／暱稱 <span class="req">*</span></label>
-                <input type="text" id="regName" name="name" placeholder="例：王小明" autocomplete="name" maxlength="40" required />
-                <span class="field-error">請填寫你的姓名或暱稱喔！</span>
-              </div>
-
-              <div class="field">
-                <label for="regDept">系級／學號 <span class="opt">（選填）</span></label>
-                <input type="text" id="regDept" name="dept" placeholder="例：資管二" maxlength="40" />
-              </div>
-            </div>
-
-            <div class="field" id="fieldContact">
-              <label for="regContact">聯絡方式 <span class="req">*</span> <span class="opt">（LINE ID／手機／Email）</span></label>
-              <input type="text" id="regContact" name="contact" placeholder="例：LINE: ming_2027 或 09xx-xxx-xxx" maxlength="80" required />
-              <span class="field-error">請留下聯絡方式方便活動前通知！</span>
-            </div>
-
-            <div class="field">
-              <label>繳費方式</label>
-              <div class="fee-toggle" role="radiogroup" aria-label="繳費方式">
-                <label class="fee-option cash">
-                  <input type="radio" name="payment" value="cash" checked />
-                  <span class="fee-tile">
-                    <strong>現場繳交 $50</strong>
-                    <span>當天於校外社辦付款</span>
-                  </span>
-                </label>
-
-                <label class="fee-option">
-                  <input type="radio" name="payment" value="voucher" />
-                  <span class="fee-tile">
-                    <strong>蔬食券折抵 💚</strong>
-                    <span>現場出示券面即可折抵</span>
-                  </span>
-                </label>
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="regNote">備註／想許的願 <span class="opt">（選填）</span></label>
-              <textarea id="regNote" name="note" rows="2" placeholder="例：飲食忌口、預計幾點到、想吃什麼鍋料…" maxlength="200"></textarea>
-            </div>
-
-            <div class="form-summary">
-              <span class="form-summary-label">預計現場費用</span>
-              <span class="form-summary-price" id="livePrice">$50</span>
-            </div>
-
-            <button type="submit" class="btn btn-gold submit-btn">🎉 送出報名</button>
-            <p class="demo-footnote">※ 目前為純前端版本，填寫資料不會儲存或上傳至伺服器</p>
-          </form>
+          <div class="signup-form" style="gap: 16px;">
+            <p style="margin: 0; color: var(--ink-muted); line-height: 1.7;">
+              點擊下方按鈕前往 Google 表單填寫報名資料，填寫完成即完成報名！
+            </p>
+            <a
+              href="https://forms.gle/GWe4KZmV3ogDLV146"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold submit-btn"
+              style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;"
+            >
+              🎉 前往填寫 Google 報名表單
+            </a>
+            <p class="demo-footnote">※ 將開啟新分頁前往 Google 表單（forms.gle/GWe4KZmV3ogDLV146）</p>
+          </div>
         </div>
 
         <!-- Digital Confirmation Pass (shown after submit) -->
